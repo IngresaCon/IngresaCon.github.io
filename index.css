@@ -1,0 +1,1138 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-image: url('BuenFinPP.png');
+    background-size: cover; /* Hace que la imagen cubra toda la pantalla */
+    background-position: center; /* Centra la imagen */
+    background-repeat: repeat;
+}
+
+header {
+    background-color: #ffffff;
+    color: white;
+    padding: 0 2%; /* Usa un porcentaje para que se ajuste al ancho de la pantalla */
+    display: flex;
+    justify-content: space-between;
+    align-items: center; /* Alinea todos los elementos verticalmente al centro */
+    height: 60px; /* Altura ajustada para mejor visibilidad */
+    position: relative;
+    z-index: 1000;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+
+.logo {
+    height: 200px;
+    width: 200px; 
+}
+
+.main-nav {
+    flex: 1;                  
+    display: flex;
+    justify-content: center;    
+}
+
+.main-nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.main-nav ul li a {
+    font-size: 16px;           
+    font-weight: 500;          
+    color: #333;              
+    text-decoration: none;      
+    padding: 8px 12px;          
+    border-radius: 8px;         
+    transition: 0.3s ease;     
+    font-family: 'Poppins', sans-serif;
+}
+
+.main-nav ul li a:hover {
+    background-color: #f0f0f0;  /* Fondo sutil */
+    color: #000;                /* Texto más oscuro */
+}
+
+
+.dropdown {
+    position: relative; 
+    display: inline-block;
+    margin-top: 9px;
+}
+
+.dropdown-content {
+    display: none; 
+    position: absolute;
+    background-color: #ffffff; 
+    box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2); 
+    z-index: 1001;
+    border-radius: 5px; 
+    min-width: 120px;
+}
+
+.dropdown-content a {
+    padding: 4px 8px; /* Reduce el espaciado interno de los enlaces */
+    text-decoration: none; /* Sin subrayado en los enlaces */
+    display: block; /* Hace que el enlace ocupe toda la línea */
+    text-align: center; /* Centra el texto en el enlace */
+    border: 1px solid rgb(255, 255, 255); /* Borde blanco para el enlace */
+    font-size: 17px; /* Tamaño de fuente más pequeño */
+    transition: background-color 0.3s; /* Transición suave para el fondo */
+}
+
+.dropdown-content a:hover {
+    background-color: #c7bebe; /* Color de fondo al pasar el mouse sobre el enlace */
+}
+
+.dropdown:hover .dropdown-content {
+    display: block; /* Muestra el contenido del dropdown al pasar el mouse */
+}
+
+.dropdown:hover > a {
+    background-color: #707272; /* Color de fondo para el enlace al pasar el mouse */
+    color: white; /* Cambia el color del texto al blanco */
+}
+
+
+.social-icons {
+    display: flex;
+    gap: 20px; /* Espacio entre los iconos */
+    margin-left: auto; /* Esto empuja los iconos hacia la derecha */
+    align-items: center; /* Centra verticalmente los iconos */
+}
+
+
+/*==============================Final del HEADER==========================*/
+
+/* Contenedor del video */
+.video-section {
+    position: relative;
+    width: 100%;
+    height: 70vh; /* Ajusta el tamaño del alto */
+    overflow: hidden;
+}
+
+/* Video de fondo */
+.video-bg {
+    position: absolute;
+    top: 10%;
+    left: 50%;
+    min-width: 150%;
+    min-height: 150%;
+    transform: translate(-50%, -50%);
+    object-fit: cover;
+    filter: brightness(60%); /* Oscurecer un poco para que resalte el texto */
+}
+
+.video-content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    color: white;
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 20px;
+    text-shadow: 0 2px 10px rgba(0,0,0,0.7);
+    
+    /* Usamos flex para centrar verticalmente sin transform */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 100%;
+    
+    /* Animación suave */
+    opacity: 0;
+    animation: slideFadeIn 1s ease-out forwards; /* forwards mantiene estado final */
+}
+
+/* Animación: desde abajo hacia el centro */
+@keyframes slideFadeIn {
+    0% {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Título */
+.video-content h1 {
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+    letter-spacing: 1px;
+    line-height: 1.2;
+    background: linear-gradient(90deg, #fff176, #ffeb3b);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Párrafo */
+.video-content {
+    display: flex;
+    flex-direction: column; /* apila los elementos verticalmente */
+    align-items: center;    /* centra horizontalmente todos los hijos */
+    text-align: center;     /* centra el texto */
+    gap: 15px;              /* espacio entre h1, p y botón */
+}
+
+.video-content p {
+    font-size: 1.4rem;               /* tamaño del texto */
+    margin-bottom: 30px;             /* espacio debajo */
+    color: rgba(255, 255, 255, 0.95); /* color con un poco más de opacidad */
+    line-height: 1.6;                /* altura de línea */
+    text-align: center;              /* centrado */
+    font-weight: 500;                /* un poco más grueso */
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.6); /* sombra para destacar sobre el video */
+    letter-spacing: 0.5px;           /* espacio entre letras */
+    animation: fadeInUp 1.2s ease forwards; /* animación sutil al cargar */
+    background: rgba(0, 0, 0, 0.123); /* fondo negro semitransparente */
+    padding: 8px 15px;
+    border-radius: 10px;
+}
+
+/* Animación de entrada */
+@keyframes fadeInUp {
+    0% {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.btn-1 {
+  background: #fff;
+  border: none;
+  padding: 10px 20px;
+  display: inline-block;
+  font-size: 15px;
+  font-weight: 600;
+  width: 200px;
+  text-transform: uppercase;
+  cursor: pointer;
+  transform: skew(-21deg);
+  position: relative;
+  color: #000;
+}
+
+.btn-1 span {
+  display: inline-block;
+  transform: skew(21deg);
+}
+
+.btn-1::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  right: 100%;
+  left: 0;
+  background: rgb(133, 128, 69);
+  opacity: 0;
+  z-index: -1;
+  transition: all 0.5s;
+}
+
+.btn-1:hover {
+  color: #fff;
+}
+
+.btn-1:hover::before {
+  left: 0;
+  right: 0;
+  opacity: 1;
+}
+
+/*===================================FINAL DEL VIDEO============================*/
+/* =======================
+   CONTENEDOR DE CURSOS
+========================== */
+/* El marco que oculta lo que sale de la pantalla */
+/* El contenedor que recorta el desborde y baja la sección */
+.carrusel-ventana {
+    overflow: hidden;
+    width: 100%;
+    margin-top: 30px; /* Espacio con la sección de arriba */
+    padding: 25px 0;
+    background: transparent;
+}
+
+.CURSOS {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 60px; /* Espacio entre cada logo */
+    width: max-content; /* Permite que la fila sea tan larga como necesite */
+    animation: scroll-infinito 40s linear infinite;
+}
+
+/* Pausa al poner el mouse */
+.CURSOS:hover {
+    animation-play-state: paused;
+}
+
+/* Cada tarjeta de curso */
+.cursos {
+    flex: 0 0 180px;
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Centra imagen y texto horizontalmente */
+    text-align: center;
+}
+
+.cursos img {
+    width: 120px;
+    height: 120px;
+    object-fit: contain;
+    transition: transform 0.3s ease;
+    cursor: pointer;
+}
+
+.cursos img:hover {
+    transform: scale(1.2);
+}
+
+.cursos h3 {
+    margin-top: 20px;
+    font-size: 1.1em;
+    color: #333; /* Ajusta el color según tu diseño */
+    font-family: sans-serif;
+}
+
+/* Animación: Se desplaza exactamente el 50% (la mitad de la cinta) */
+@keyframes scroll-infinito {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        /* Movemos hasta la mitad para que el ciclo sea imperceptible */
+        transform: translateX(calc(-50% - 30px)); 
+    }
+}
+
+.CURSOS.detenido {
+    animation-play-state: paused !important;
+}
+
+/* Estilos para el curso seleccionado (usando tu código original) */
+.cursos.seleccionado img {
+    transform: scale(1.38);
+    filter: drop-shadow(0 0 10px rgba(0,0,0,0.2)); /* Un toque extra para resaltarlo */
+    border: 2px solid #b6d44a; /* Opcional: un borde de color */
+    border-radius: 50%;
+}
+
+.cursos.seleccionado h3 {
+    color: #b6d44a;
+    font-weight: bold;
+}
+
+/* =======================
+   SECCIÓN DEL CURSO
+========================== */
+
+
+.seccion-curso {
+        width: 100%;
+        max-width: 1100px;
+        position: relative;
+        margin: 0 auto;
+        opacity: 0;
+        visibility: hidden;
+        max-height: 0;
+        transform: translateY(20px);
+        transition: all 0.5s cubic-bezier(0.25, 0.8, 0.25, 1);
+    }
+
+    /* Estado visible */
+    .seccion-curso.activa {
+        opacity: 1;
+        visibility: visible;
+        max-height: 2000px; /* Altura suficiente para el contenido */
+        transform: translateY(0);
+    }
+
+    .triangulo {
+        width: 0;
+        height: 0;
+        border-left: 15px solid transparent;
+        border-right: 15px solid transparent;
+        border-bottom: 15px solid #d83434; /* Color del fondo de la tarjeta */
+        position: absolute;
+        top: -14px; 
+        left: 50%; /* Se calcula con JS */
+        transition: left 0.3s ease;
+        z-index: 10;
+        filter: drop-shadow(0 -2px 2px rgba(0,0,0,0.05));
+    }
+
+    /* =========================================
+       3. DISEÑO DE LA TARJETA (Plan Alto Rendimiento)
+    ========================================== */
+    /* Variables CSS dinámicas */
+  #contenido-curso {
+        --color-tema: #ffffff;
+        /* Agregamos padding para que no pegue con el triangulo arriba */
+        padding-top: 20px; 
+        padding-bottom: 20px;
+        width: 100%;
+        display: flex;       /* Flexbox para ayudar al centrado */
+        justify-content: center; 
+    }
+
+    .plan-container {
+        display: flex;
+        flex-direction: column;
+        background-color: #fff;
+        border-radius: 20px;
+        box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+        overflow: hidden;
+        position: relative;
+        
+        /* --- NUEVAS LÍNEAS PARA CENTRAR --- */
+        width: 95%;          /* En móviles ocupa el 95% de la pantalla */
+        max-width: 1200px;   /* En PC no pasará de 1200px */
+        margin: 0 auto;      /* Centra el elemento horizontalmente */
+    }
+
+    /* Borde superior de color */
+    .plan-container::before {
+        content: ''; position: absolute; top: 0; left: 0; right: 0; height: 6px;
+        background: var(--color-tema); z-index: 2;
+    }
+
+    .plan-header {
+        background: var(--color-tema);
+        color: #fff;
+        text-align: center;
+        padding: 35px 20px;
+        transition: background 0.3s ease;
+    }
+
+    .plan-header h2 { margin: 0; font-size: 2em; font-weight: 700; text-transform: uppercase; }
+    .plan-subtitle { margin-top: 5px; opacity: 0.9; font-weight: 400; }
+    
+    .header-divider {
+        width: 60px; height: 4px; background-color: rgba(255,255,255,0.4); 
+        margin: 15px auto 0; border-radius: 2px;
+    }
+
+    .plan-content {
+        display: flex; gap: 30px; padding: 40px; flex-wrap: wrap;
+    }
+
+    .plan-col { flex: 1; min-width: 260px; }
+
+    .plan-col h3 {
+        color: var(--color-tema);
+        font-size: 1.2em; border-bottom: 2px solid #f0f0f0; 
+        padding-bottom: 10px; margin-bottom: 20px;
+        font-weight: 700;
+    }
+
+    /* Listas */
+    ul { list-style: none; padding: 0; margin: 0; }
+    li { margin-bottom: 12px; display: flex; align-items: flex-start; line-height: 1.5; font-size: 0.95em; color: #444; }
+
+    /* Estilo viñetas izquierda */
+    .plan-left li::before {
+        content: '✓'; color: #fff; font-weight: bold; margin-right: 10px;
+        background-color: var(--color-tema);
+        width: 20px; height: 20px; display: flex; justify-content: center; 
+        align-items: center; border-radius: 50%; font-size: 10px; flex-shrink: 0;
+        margin-top: 2px;
+    }
+
+    /* Estilo horarios centro */
+    .plan-center li {
+        background-color: #f8f9fa; padding: 12px; border-radius: 8px;
+        border-left: 4px solid var(--color-tema);
+        margin-bottom: 10px;
+    }
+
+    /* Estilo precio derecha */
+    .plan-right {
+        text-align: center; display: flex; flex-direction: column; 
+        justify-content: center; background: #fafafa; padding: 25px; border-radius: 15px; border: 1px solid #eee;
+    }
+
+    .plan-price {
+        font-size: 2.8em; font-weight: 700; color: var(--color-tema); margin: 15px 0;
+    }
+
+    .inscription-btn {
+        background-color: var(--color-tema);
+        color: #fff; border: none; padding: 15px 30px; border-radius: 50px;
+        font-size: 1em; font-weight: 600; cursor: pointer; transition: all 0.3s;
+        text-transform: uppercase; box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    .inscription-btn:hover { filter: brightness(0.85); transform: translateY(-2px); }
+
+/*==============================FINAL CURSOS===========================================*/
+
+.intro-container { 
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    text-align: center;
+}
+
+h3 {
+    font-size: 60px;
+    color: #661313;
+}
+
+h2 {
+    font-size: 60px;
+    color: #ffffff;
+}
+
+p.description {
+    font-size: 30px; /* <-- Aumenté de 20 a 26 */
+    color: #2a2272;
+    margin: 0 auto 20px;
+    max-width: 1000px;
+}
+/* Texto de tarjetas */
+.texto-card {
+    background-color: #ffffff00;
+    padding: 25px;
+    font-size: 1em;
+    font-family: 'Arial', sans-serif;
+    text-align: justify;
+    margin: 0;
+    line-height: 1.6;
+}
+
+/* Estructura del slider */
+.card-slider-container {
+    position: relative;
+    width: 100%;
+    max-width: 1300px;
+    margin: 40px auto 0;
+}
+
+.card-slider {
+    display: flex;
+    transition: transform 0.5s ease;
+    overflow: hidden;
+}
+
+.card-group {
+    display: flex;
+    width: 100%;
+}
+
+.offerings {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding: 60px;
+    margin-top: -60px;
+    width: 95%;
+}
+
+.offering {
+    background-color: white;
+    border-radius: 5px;
+    box-shadow: 0 5px 10px #2f2a6d96;
+    margin: 10px;
+    width: 300px;
+    height: 400px;
+    flex: 0 0 auto;
+    transition: transform 0.2s ease;
+    position: relative;
+    perspective: 1000px;
+}
+
+.offering-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transform-style: preserve-3d;
+    transition: transform 0.8s ease;
+}
+
+.offering.flipped .offering-inner {
+    transform: rotateY(180deg);
+}
+
+.offering-front,
+.offering-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.offering-front {
+    background-color: #ffffff;
+}
+
+.offering-back {
+    transform: rotateY(180deg);
+    background-color: #faf9f9;
+}
+
+.offering img {
+    width: 100%;
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+    margin-top: 20px;
+}
+
+.offering h3 {
+    font-size: 18px;
+    color: #302b83;
+    padding: 15px 10px 5px;
+}
+
+.button {
+  cursor: pointer;
+  position: relative;
+  padding: 10px 24px;
+  font-size: 18px;
+  color: rgb(193, 163, 98);
+  border: 2px solid rgb(193, 163, 98);
+  border-radius: 34px;
+  background-color: transparent;
+  font-weight: 600;
+  transition: all 0.3s cubic-bezier(0.23, 1, 0.320, 1);
+  overflow: hidden;
+}
+
+.button::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: 50px;
+  height: 50px;
+  border-radius: inherit;
+  scale: 0;
+  z-index: -1;
+  background-color: rgb(193, 163, 98);
+  transition: all 0.6s cubic-bezier(0.23, 1, 0.320, 1);
+}
+
+.button:hover::before {
+  scale: 3;
+}
+
+.button:hover {
+  color: #212121;
+  scale: 1.1;
+  box-shadow: 0 0px 20px rgba(193, 163, 98,0.4);
+}
+
+.button:active {
+  scale: 1;
+}
+
+/*=======================================FINAL TARJETAS=========================*/
+
+#app {
+  min-height: 50px;
+  display: flex;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.contenedor {
+  width: 100%;
+  max-width: 1200px;
+  height: 607px;
+  background-color: #85851b96;
+  border-radius: 10px;
+}
+
+.card {
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 0 25px rgba(154, 165, 60, 0.606);
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+  min-height: 600px;
+}
+
+/* Panel Información */
+.panel-info {
+  grid-column: span 2;
+  padding: 3rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.icon-circle {
+  width: 70px;
+  height: 70px;
+  background: #fff;
+  border-radius: 50%;
+  font-size: 2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 1.7rem;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+#titulo {
+  font-size: 3rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+  line-height: 1.1;
+}
+
+#subtitulo {
+  font-size: 1.2rem;
+  line-height: 1.6;
+}
+
+.info-items {
+  margin-top: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.info-item {
+  display: flex;
+  gap: 1rem;
+}
+
+.info-icon {
+  width: 50px;
+  height: 50px;
+  background: rgba(255, 255, 255, 0.61);
+  font-size: 1.8rem;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Panel Formulario */
+.panel-form {
+  grid-column: span 3;
+  padding: 3rem;
+  background: #f8f8f8;
+  display: flex;
+  align-items: center;
+}
+
+form {
+  width: 100%;
+}
+
+/* Grid del formulario */
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.2rem;
+}
+
+.campo-full {
+  grid-column: span 2;
+}
+.campo-full textarea {
+  resize: none;       /* Quita la esquina de redimensionamiento */
+  width: 100%;        /* Ancho completo del contenedor */
+  height: 100px;      /* Tamaño fijo */
+  padding: 10px;      
+  border-radius: 8px; /* Más cuadrados o redondeados según quieras */
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  box-sizing: border-box;
+}
+
+
+/* Inputs */
+label {
+  font-size: 1rem;
+  font-weight: bold;
+  margin-bottom: 8px;
+  display: block;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 14px;
+  border-radius: 5px;
+  border: 2px solid #ccc;
+  font-size: 1rem;
+  outline: none;
+  height: 40px; 
+  transition: 0.2s;
+}
+
+textarea {
+    width: 350px;       /* Tamaño fijo horizontal */
+    height: 150px;      /* Tamaño fijo vertical */
+    resize: none;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+input:focus,
+select:focus {
+  border-color: #000;
+}
+
+/* Radios */
+.radios {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.radio-op input {
+  display: none;
+}
+
+.radio-op div {
+  padding: 12px;
+  border-radius: 12px;
+  border: 2px solid #ccc;
+  text-align: center;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.radio-op input:checked + div {
+  border-color: #85851b96;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.25);
+}
+
+/* Botón enviar */
+.btn-enviar {
+  width: 100%;
+  padding: 16px;
+  background: black;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  margin-top: 1rem;
+  font-size: 1.3rem;
+  font-weight: bold;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.btn-enviar:hover {
+  transform: translateY(-3px);
+  background-color: #85851b96;
+  box-shadow: 0 8px 20px #85851b96;
+}
+
+
+footer {
+        width: 100%;
+        text-align: center;
+        padding: 10px 0;
+        margin-top: 20px; /* Aumenta este valor para bajar el pie de página */
+        border-top: 1px solid rgb(255, 255, 255); /* Línea negra delgada */
+        background-color: #000000;
+        font-size: 14px;
+    }
+
+    .footer-container p {
+        font-size: 1em;
+        color: rgb(255, 255, 255);
+        margin-bottom: 20px;
+        margin-top: 10px;
+    }
+
+    .contact-info {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 100px; /* Espacio entre los iconos de contacto */
+    }
+
+    .contact-item {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .contact-item a {
+    display: flex;
+    align-items: center;  /* Alinea la imagen y el texto verticalmente */
+    gap: 8px;             /* Espacio entre imagen y texto */
+    text-decoration: none; /* Quita subrayado si quieres */
+    color: inherit;       /* Mantiene el color original */
+}
+
+
+    .contact-item span {
+        font-size: 1.2em;
+        color: rgb(255, 255, 255);
+    }
+
+@media (max-width: 900px) {
+
+    /* --- 1. HEADER (Menú Hamburguesa) --- */
+    /* Ajustes para que funcione con el HTML del truco del checkbox */
+   header {
+        padding: 0 20px;
+        height: 70px;
+        position: relative; /* Importante para que funcione el absolute */
+    }
+
+    /* 2. Centrar el Logo a la fuerza */
+    .logo-container {
+        position: absolute;
+        left: 50%;
+        top: 50%;
+        transform: translate(-50%, -50%); /* Esto logra el centrado matemático exacto */
+        z-index: 1001; /* Asegura que esté por encima */
+    }
+
+    .logo {
+        height: 150px; /* Tu tamaño deseado */
+        width: auto;
+    }
+
+    /* Mostrar icono hamburguesa */
+    .menu-icon {
+        display: block;
+        font-size: 30px;
+        cursor: pointer;
+        color: #333; /* O blanco si tu fondo es oscuro */
+        order: 3;
+    }
+
+    /* Ocultar menú normal y convertirlo en desplegable */
+    .main-nav {
+        display: none; /* Oculto por defecto */
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        background-color: white;
+        box-shadow: 0 10px 15px rgba(0,0,0,0.1);
+        z-index: 999;
+    }
+
+    /* Mostrar menú cuando el checkbox invisible está activado */
+    #menu-toggle:checked ~ .main-nav {
+        display: block;
+    }
+
+    .main-nav ul {
+        flex-direction: column;
+        padding: 0;
+    }
+
+    .main-nav ul li {
+        width: 100%;
+        text-align: center;
+        border-bottom: 1px solid #eee;
+        margin: 0;
+    }
+
+    .main-nav ul li a {
+        display: block;
+        padding: 15px;
+        font-size: 18px;
+    }
+
+    /* Iconos sociales en móvil */
+    .social-icons {
+        display: none; /* Opcional: ocultarlos para ahorrar espacio o moverlos */
+    }
+
+
+    /* --- 2. SECCIÓN DE VIDEO Y TÍTULOS --- */
+    .video-content h1 {
+        font-size: 2rem; /* Reducir de 3rem a 2rem */
+    }
+
+    .video-content p {
+        font-size: 1rem;
+        padding: 10px;
+    }
+
+    /* Títulos generales gigantes (h2, h3) */
+    h2, h3 {
+        font-size: 15px !important; /* Forzamos reducción de 60px a 32px */
+    }
+
+    p.description {
+        font-size: 18px; /* Reducir de 30px a 18px */
+        padding: 0 15px;
+    }
+
+
+    /* --- 3. ICONOS DE CURSOS --- */
+    .CURSOS {
+        flex-wrap: wrap; /* Permite que bajen de línea */
+        gap: 20px;
+        margin-top: 60px;
+    }
+
+    .cursos {
+        flex: 0 1 45%; /* En móvil mostramos 2 por fila */
+    }
+    
+    .cursos img {
+        width: 80px;
+        height: 80px;
+    }
+
+
+    /* --- 4. TARJETAS FLIP (SLIDER) --- */
+    .offerings {
+        justify-content: center;
+        padding: 20px;
+        margin-top: 0;
+    }
+    
+    .offering {
+        width: 100%; /* Ocupar ancho completo en móvil */
+        max-width: 320px;
+        margin-bottom: 30px;
+    }
+
+    #app {
+        padding: 1rem;
+    }
+
+    .contenedor {
+        height: auto; /* Altura automática para que crezca según contenido */
+    }
+
+    .layout {
+        display: flex;
+        flex-direction: column; /* Cambiar Grid a Columna */
+    }
+
+    .panel-info {
+        padding: 2rem;
+        text-align: center;
+    }
+    
+    .icon-circle {
+        margin: 0 auto 1.5rem; /* Centrar icono */
+    }
+
+    #titulo {
+        font-size: 2rem;
+    }
+
+    .panel-form {
+        padding: 2rem;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr; /* Una sola columna para inputs */
+    }
+
+    .campo-full {
+        grid-column: span 1;
+    }
+
+    /* Arreglar el Textarea que tenía ancho fijo */
+    textarea {
+        width: 100% !important; /* Forzar ancho fluido */
+        min-width: 100%;
+    }
+
+    .radios {
+        grid-template-columns: 1fr; /* Botones de radio uno debajo de otro */
+    }
+
+
+    /* --- 6. FOOTER --- */
+    .contact-info {
+        flex-direction: column;
+        gap: 15px;
+    }
+}
+.btn-cerrar-modal {
+    display: none; 
+}
+
+/* 2. ESTADO MÓVIL (Celulares):
+   Solo se activa si la pantalla mide menos de 768px */
+@media (max-width: 768px) {
+
+    /* Hacemos VISIBLE el botón de cerrar solo aquí */
+    .btn-cerrar-modal {
+        display: block;
+        position: absolute;
+        top: 15px;
+        right: 20px;
+        font-size: 40px;
+        color: #ffffff; /* Blanco para resaltar sobre el color del curso */
+        background: transparent;
+        border: none;
+        cursor: pointer;
+        z-index: 10000; /* Por encima de todo */
+        line-height: 1;
+        font-weight: bold;
+        text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+    }
+
+    /* Convertimos la tarjeta en un "Modal" de pantalla completa */
+    .seccion-curso.activa {
+        position: fixed !important; /* Fixed lo saca del flujo normal */
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100vh; /* 100% del alto de la ventana */
+        max-height: 100vh;
+        z-index: 9999;
+        margin: 0;
+        padding: 0;
+        background-color: #fff; /* Fondo blanco base */
+        overflow-y: auto; /* Permite scroll dentro de la tarjeta */
+    }
+
+    /* Ocultamos el triangulito decorativo en móvil */
+    .seccion-curso.activa .triangulo {
+        display: none;
+    }
+
+    /* Ajustes para que el contenido se vea bien en full screen */
+    .plan-container {
+        width: 100%;
+        min-height: 100%; /* Para que cubra todo el alto */
+        border-radius: 0; /* Quitamos bordes redondeados */
+        box-shadow: none;
+        margin: 0;
+    }
+
+    /* El encabezado (Título del curso) se queda pegado arriba al bajar */
+    .plan-header {
+        position: sticky;
+        top: 0;
+        z-index: 900;
+        padding-top: 40px; /* Espacio extra arriba */
+    }
+}
+    

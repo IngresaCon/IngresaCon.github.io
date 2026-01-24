@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>INGRESA - Cursos de Preparación</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+
+</head>
+<body>
+
+<header>
+   <!-- LOGO -->
+    <div class="logo-container">
+        <img src="LOGO ingresa.png" alt="Logo Ingresa" class="logo">
+    </div>
+
+    <!-- NAVEGACIÓN -->
+    <nav class="main-nav">
+        <ul class="nav-list">
+            <li><a href="index.html">Inicio</a></li>
+
+            <!-- DROPDOWN CURSOS -->
+            <li class="dropdown">
+                <a href="#">Cursos ▼</a>
+                <div class="dropdown-content">
+                    <!-- Los enlaces tienen la clase btn-menu y data-curso para que funcione tu JS -->
+                    <a href="#" class="btn-menu" data-curso="comipems">MEDIA SUPERIOR</a>
+                    <a href="#" class="btn-menu" data-curso="ipn">IPN</a>
+                    <a href="#" class="btn-menu" data-curso="unam">UNAM</a>
+                    <a href="#" class="btn-menu" data-curso="uam">UAM</a>
+                    <a href="#" class="btn-menu" data-curso="uaemex">UAEMEX</a>
+                    <a href="#" class="btn-menu" data-curso="uady">UADY</a>
+                    <a href="#" class="btn-menu" data-curso="uv">UV</a>
+                    <a href="#" class="btn-menu" data-curso="tecnm">TECNM</a>
+                    <a href="#" class="btn-menu" data-curso="uaslp">UASLP</a>
+                    <a href="#" class="btn-menu" data-curso="uaeh">UAEH</a>
+                </div>
+            </li>
+
+            <li><a href="NOSOTROS.html">Nosotros</a></li>
+            <li><a href="#app">Contáctanos</a></li>
+        </ul>
+    </nav>
+
+    <div class="social-icons">
+        <a href="https://wa.me/525524498795"><img src="whts.png" alt="WhatsApp" width="30"></a>
+        <a href="https://www.facebook.com/IngresaUNAM/?locale=es_LA"><img src="fb.png" alt="Facebook" width="30"></a>
+        <a href="https://www.instagram.com/ingresacon/"><img src="ig.png" alt="Instagram" width="30"></a>
+    </div>
+</header>
+
+<!-- VIDEO -->
+<section class="video-section">
+    <video autoplay muted loop class="video-bg">
+        <source src="entrada.mp4" type="video/mp4">
+    </video>
+
+    <div class="video-content">
+        <h1>Transforma tu preparación en resultados reales.</h1>
+        <p>Tu futuro empieza con una decisión hoy.</p>
+        
+        <!-- AQUÍ ESTÁ EL CAMBIO: Agregamos el onclick -->
+        <button class="btn-1" onclick="document.getElementById('app').scrollIntoView({behavior: 'smooth'})">
+            <span>Inscríbete</span>
+        </button>
+
+    </div>
+</section>
+
+<!-- NUESTROS CURSOS -->
+<div class="carrusel-ventana">
+    <div id="CURSOS" class="CURSOS">
+        <div class="cursos" data-curso="ipn"><img src="poli.png" class="icono-curso"><h3>IPN</h3></div>
+        <div class="cursos" data-curso="unam"><img src="unam.png" class="icono-curso"><h3>UNAM</h3></div>
+        <div class="cursos" data-curso="uam"><img src="uam.png" class="icono-curso"><h3>UAM</h3></div>
+        <div class="cursos" data-curso="uaemex"><img src="uaemex.png" class="icono-curso"><h3>UAEMEX</h3></div>
+        <div class="cursos" data-curso="uady"><img src="uady.png" class="icono-curso"><h3>UADY</h3></div>
+        <div class="cursos" data-curso="comipems"><img src="ecoems.png" class="icono-curso"><h3>Media Sup.</h3></div>
+        <div class="cursos" data-curso="uv"><img src="uv.png" class="icono-curso"><h3>UV</h3></div>
+        <div class="cursos" data-curso="tecnm"><img src="tecnm.png" class="icono-curso"><h3>TECNM</h3></div>
+        <div class="cursos" data-curso="uaslp"><img src="UASLP.png" class="icono-curso"><h3>UASLP</h3></div>
+        <div class="cursos" data-curso="uaeh"><img src="UAEH.png" class="icono-curso"><h3>UAEH</h3></div>
+
+        <div class="cursos" data-curso="ipn"><img src="poli.png" class="icono-curso"><h3>IPN</h3></div>
+        <div class="cursos" data-curso="unam"><img src="unam.png" class="icono-curso"><h3>UNAM</h3></div>
+        <div class="cursos" data-curso="uam"><img src="uam.png" class="icono-curso"><h3>UAM</h3></div>
+        <div class="cursos" data-curso="uaemex"><img src="uaemex.png" class="icono-curso"><h3>UAEMEX</h3></div>
+        <div class="cursos" data-curso="uady"><img src="uady.png" class="icono-curso"><h3>UADY</h3></div>
+        <div class="cursos" data-curso="comipems"><img src="ecoems.png" class="icono-curso"><h3>Media Sup.</h3></div>
+        <div class="cursos" data-curso="uv"><img src="uv.png" class="icono-curso"><h3>UV</h3></div>
+        <div class="cursos" data-curso="tecnm"><img src="tecnm.png" class="icono-curso"><h3>TECNM</h3></div>
+        <div class="cursos" data-curso="uaslp"><img src="UASLP.png" class="icono-curso"><h3>UASLP</h3></div>
+        <div class="cursos" data-curso="uaeh"><img src="UAEH.png" class="icono-curso"><h3>UAEH</h3></div>
+    </div>
+</div>
+
+<!-- 2. CONTENEDOR DE LA TARJETA -->
+<section id="seccion-curso" class="seccion-curso" data-abierto="">
+    <div class="triangulo"></div>
+    <div id="contenido-curso" class="contenido-curso" style="width: 100%;">
+        <!-- Aquí se inyecta el HTML con JS -->
+    </div>
+</section>
+
+<!-- INTRODUCCIÓN -->
+<div class="intro-container">
+    <h>¿Qué ofrecemos?</h3>
+    <p class="description">Asegura tu lugar en la institución de tus sueños</p>
+</div>
+
+<!-- TARJETAS - SLIDER -->
+<div class="card-slider">
+    <div class="card-group">
+        <div class="offerings">
+            <!-- 1 -->
+            <div class="offering">
+                <div class="offering-inner">
+                    <div class="offering-front">
+                        <img src="Preparacion.jpg" alt="Preparación completa">
+                        <h3>Profesores Especializados</h3>
+                        <button class="button ver-mas">Ver más</button>
+                    </div>
+                    <div class="offering-back">
+                        <h3>Profesores Especializados</h3>
+                        <p class="texto-card">Nuestros maestros altamente capacitados te guían con estrategias efectivas y atención personalizada para que alcances tu máximo potencial.</p>
+                    <button class="button ver-menos">Ver menos</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2 -->
+            <div class="offering">
+                <div class="offering-inner">
+                    <div class="offering-front">
+                        <img src="examen.jpg" alt="Exámenes Simulacro">
+                        <h3>Exámenes Simulacro</h3>
+                        <button class="button ver-mas">Ver más</button>
+                    </div>
+                    <div class="offering-back">
+                        <h3>Exámenes Simulacro</h3>
+                        <p class="texto-card">Simula el examen real, identifica tus fortalezas y mejora tus resultados con nuestros exámenes simulacro ilimitados disponibles 24/7.</p>
+                        <button class="button ver-menos">Ver menos</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3 -->
+            <div class="offering">
+                <div class="offering-inner">
+                    <div class="offering-front">
+                        <img src="plataforma.jpg" alt="Plataforma Educativa">
+                        <h3>Plataforma Educativa</h3>
+                        <button class="button ver-mas">Ver más</button>
+                    </div>
+                    <div class="offering-back">
+                        <h3>Plataforma Educativa</h3>
+                        <p class="texto-card">Accede a nuestra plataforma educativa y encuentra todos los recursos que necesitas: ejercicios, guías, exámenes y seguimiento de tu progreso en un solo lugar.</p>
+                        <button class="button ver-menos">Ver menos</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4 -->
+            <div class="offering">
+                <div class="offering-inner">
+                    <div class="offering-front">
+                        <img src="clases online.png" alt="Clases en vivo">
+                        <h3>Diferentes Modalidades</h3>
+                        <button class="button ver-mas">Ver más</button>
+                    </div>
+                    <div class="offering-back">
+                        <h3>Diferentes Modalidades</h3>
+                        <p class="texto-card">Elige la modalidad que se adapte a ti: clases presenciales para interacción directa o en línea para estudiar desde cualquier lugar con total comodidad.</p>
+                        <button class="button ver-menos">Ver menos</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 5 -->
+            <div class="offering">
+                <div class="offering-inner">
+                    <div class="offering-front">
+                        <img src="Temario.png" alt="Temarios">
+                        <h3>Temarios Resueltos</h3>
+                        <button class="button ver-mas">Ver más</button>
+                    </div>
+                    <div class="offering-back">
+                        <h3>Temarios Resueltos y Actualizados</h3>
+                        <p class="texto-card">Accede a temarios totalmente resueltos y siempre actualizados para que estudies con material confiable y al día con los exámenes.</p>
+                        <button class="button ver-menos">Ver menos</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 6 -->
+            <div class="offering">
+                <div class="offering-inner">
+                    <div class="offering-front">
+                        <img src="guía.png" alt="Guías">
+                        <h3>Guías Resueltas</h3>
+                        <button class="button ver-mas">Ver más</button>
+                    </div>
+                    <div class="offering-back">
+                        <h3>Guías Resueltas</h3>
+                        <p class="texto-card">Accede a nuestras guías completamente resueltas basadas en las oficiales para que estudies de manera eficiente y refuerces tus conocimientos paso a paso.</p>
+                        <button class="button ver-menos">Ver menos</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 7 -->
+            <div class="offering">
+                <div class="offering-inner">
+                    <div class="offering-front">
+                        <img src="horarios.png" alt="Horarios">
+                        <h3>Horarios Flexibles</h3>
+                        <button class="button ver-mas">Ver más</button>
+                    </div>
+                    <div class="offering-back">
+                        <h3>Horarios Flexibles</h3>
+                        <p class="texto-card">Organiza tu estudio según tu tiempo: nuestras clases y recursos están disponibles en horarios flexibles que se adaptan a tu rutina.</p>
+                        <button class="button ver-menos">Ver menos</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 8 -->
+            <div class="offering">
+                <div class="offering-inner">
+                    <div class="offering-front">
+                        <img src="clase.png" alt="Clases">
+                        <h3>Clases Extra</h3>
+                        <button class="button ver-mas">Ver más</button>
+                    </div>
+                    <div class="offering-back">
+                        <h3>Clases Extra</h3>
+                        <p class="texto-card">En caso de que lo requieras aprovecha nuestras clases extra gratuitas y potencia tu preparación sin pagar de más.</p>
+                        <button class="button ver-menos">Ver menos</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+<!-- SCRIPTS TARJETAS -->
+<script>
+        // Lógica para girar al hacer clic en "Ver más"
+        document.querySelectorAll('.ver-mas').forEach(button => {
+            button.addEventListener('click', function() {
+                // Busca el contenedor padre .offering y le agrega la clase .flipped
+                this.closest('.offering').classList.add('flipped');
+            });
+        });
+
+        // Lógica para volver al hacer clic en "Volver"
+        document.querySelectorAll('.ver-menos').forEach(button => {
+            button.addEventListener('click', function() {
+                // Busca el contenedor padre .offering y le quita la clase .flipped
+                this.closest('.offering').classList.remove('flipped');
+            });
+        });
+    </script>
+
+<!-- CONTACTO -->
+<div id="app">
+  <div class="contenedor">
+    <div class="gold-border">
+      <div class="card">
+        <div class="layout">
+          
+          <!-- PANEL INFORMACIÓN -->
+          <div class="panel-info">
+            <div class="info-header">
+              <div class="icon-circle">☎️</div>
+
+              <h4 id="titulo">Solicita Información</h4>
+              <p id="subtitulo">Completa tus datos y nos pondremos en contacto contigo</p>
+            </div>
+
+            <div class="info-items">
+              <div class="info-item">
+                <div class="info-icon">📧</div>
+                <div>
+                  <h3>Email</h3>
+                  <p>ingresacon@hotmail.com</p>
+                </div>
+              </div>
+
+              <div class="info-item">
+                <div class="info-icon">📱</div>
+                <div>
+                  <h3>Teléfono</h3>
+                  <p>55 2449 8795</p>
+                </div>
+              </div>
+
+              <div class="info-item">
+                <div class="info-icon">⏰</div>
+                <div>
+                  <h3>Horario</h3>
+                  <p>Lun - Sáb: 9:00 AM - 6:00 PM</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- PANEL FORMULARIO -->
+          <div class="panel-form">
+            <form id="contactForm">
+              <div class="form-grid">
+
+                <div class="campo">
+                  <label for="nombre">Nombre Completo *</label>
+                  <input type="text" id="nombre" name="nombre" required placeholder="Tu nombre completo">
+                </div>
+
+                <div class="campo">
+                  <label for="correo">Correo Electrónico *</label>
+                  <input type="email" id="correo" name="correo" required placeholder="tucorreo@ejemplo.com">
+                </div>
+
+                <div class="campo">
+                  <label for="telefono">Teléfono *</label>
+                  <input type="tel" id="telefono" name="telefono" required placeholder="+52 123 456 7890">
+                </div>
+
+                <div class="campo">
+                  <label for="curso">Curso de Interés *</label>
+                  <select id="curso" name="curso" required>
+                    <option value="">Selecciona un curso</option>
+                    <option value="UNAM"> UNAM</option>
+                    <option value="IPN">IPN</option>
+                    <option value="UAM">UAM</option>
+                    <option value="UAEMEX">UAEMEX</option>
+                    <option value="UADY">UADY</option>
+                    <option value="MEDIA SUPERIOR">MEDIA SUPERIOR</option>
+                    <option value="UV">UV</option>
+                    <option value="TECNM">TECNM</option>
+                    <option value="UASLP">UASLP</option>
+                    <option value="UAEH">UAEH</option>
+                  </select>
+                </div>
+
+                <div class="campo campo-full">
+                  <label>Modalidad de Interés *</label>
+                  <div class="radios">
+                    <label class="radio-op">
+                      <input type="radio" name="modalidad" value="Presencial" required>
+                      <div>Presencial</div>
+                    </label>
+
+                    <label class="radio-op">
+                      <input type="radio" name="modalidad" value="En línea" required>
+                      <div>En línea</div>
+                    </label>
+
+                    <label class="radio-op">
+                      <input type="radio" name="modalidad" value="Híbrido" required>
+                      <div>Híbrida</div>
+                    </label>
+                  </div>
+                </div>
+
+                <div class="campo campo-full">
+                  <label for="mensaje">Mensaje *</label>
+                  <textarea id="mensaje" name="mensaje" rows="4" required placeholder="Cuéntanos tu carrera de interés"></textarea>
+                </div>
+
+              </div>
+
+              <button type="submit" id="submitBtn" class="btn-enviar">
+                <span id="btnText">Enviar Solicitud</span>
+                <span id="btnSpinner" class="spinner hidden"></span>
+              </button>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<!-- FOOTER -->
+<footer>
+    <div class="footer-container">
+        <p>Escríbenos por medio del chat de la página o:</p>
+
+        <div class="contact-info">
+            <div class="contact-item">
+                <a href="https://wa.me/525524498795"><img src="wts.png" alt="WhatsApp" width="30">
+                <span>5524498795</span>
+                </a>
+            </div>
+
+            <div class="contact-item">
+                <a href="https://www.facebook.com/IngresaUNAM/?locale=es_LA"><img src="fb.png" alt="Facebook" width="30">
+                <span>Ingresa.con</span>
+                </a>
+            </div>
+
+            <div class="contact-item">
+                <a href="https://www.instagram.com/ingresacon/" target="_blank">
+                <img src="ig.png" alt="Instagram" width="30">
+                <span>Ingresa.con</span>
+                </a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<!-- CHAT CRISP -->
+<script type="text/javascript">
+    window.$crisp = [];
+    window.CRISP_WEBSITE_ID = "e74f25df-c4f6-4c82-8964-59631d82ef23";
+    (function () {
+        let d = document;
+        let s = d.createElement("script");
+        s.src = "https://client.crisp.chat/l.js";
+        s.async = 1;
+        d.getElementsByTagName("head")[0].appendChild(s);
+    })();
+</script>
+<script src="script.js"></script>
+  <script src="https://cdn.tailwindcss.com"></script>
+</body>
+</html>
